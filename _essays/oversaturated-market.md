@@ -44,7 +44,7 @@ I am not the only one who maps the app first. Semgrep's commercial product and t
 
 ## Effects so far
 
-I reported twelve bugs to eight open source projects, all in one week of December. All of them started from a place my tool pointed me to. Some of them it wrote up on its own, some I worked out by hand from there, and I reproduced every single one live before sending it. Five look accepted so far and one of those got fixed the same day. One of the bugs was sitting in the code for over ten years.
+I reported twelve bugs to eight open source projects, all in one week of December. All of them started from a place my tool pointed me to. Some of them it wrote up on its own, some I worked out by hand from there, and I reproduced every single one live before sending it. Six look accepted so far and one of those got fixed the same day. One of the bugs was sitting in the code for over ten years.
 
 I was stoked for days, to be honest. This is code that other researchers, and probably a lot of other people's LLMs, are looking at all the time.
 
