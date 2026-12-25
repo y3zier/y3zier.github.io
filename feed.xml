@@ -1,0 +1,27 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.title | xml_escape }}</title>
+    <link>{{ '/' | absolute_url }}</link>
+    <description>{{ site.description | xml_escape }}</description>
+    <language>en</language>
+    <atom:link href="{{ '/feed.xml' | absolute_url }}" rel="self" type="application/rss+xml"/>
+    {% assign days = site.essays | group_by: "written" | sort: "name" | reverse %}
+    {% for day in days %}
+    {% assign items = day.items | sort: "part" %}
+    {% for item in items %}
+    <item>
+      <title>{{ item.title | xml_escape }}</title>
+      <link>{{ item.url | absolute_url }}</link>
+      <guid>{{ item.url | absolute_url }}</guid>
+      {% if item.series %}{% assign collection = site.series | where: "slug", item.series | first %}{% if collection %}<category>{{ collection.title | xml_escape }}</category>{% endif %}{% endif %}
+      <pubDate>{{ item.written | date_to_rfc822 }}</pubDate>
+      <description>{{ item.summary | xml_escape }}</description>
+    </item>
+    {% endfor %}
+    {% endfor %}
+  </channel>
+</rss>

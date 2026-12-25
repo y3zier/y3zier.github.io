@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.summary | default: site.description | escape }}">
+  <meta name="author" content="{{ site.author | escape }}">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ page.summary | default: site.description | escape }}">
+  <meta property="og:type" content="{% if page.collection == 'essays' %}article{% else %}website{% endif %}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" type="application/rss+xml" href="{{ '/feed.xml' | relative_url }}" title="{{ site.title | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+    <nav aria-label="Main">
+      <a href="{{ '/' | relative_url }}"{% if page.home %} aria-current="page"{% endif %}>Posts</a>
+      <a href="{{ '/series/' | relative_url }}"{% if page.url == '/series/' %} aria-current="page"{% elsif page.collection == 'series' %} aria-current="location"{% endif %}>Series</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+      <a href="{{ '/feed.xml' | relative_url }}" title="Subscribe via RSS">RSS</a>
+    </nav>
+  </header>
+  <main id="main">
+    {{ content }}
+  </main>
+  <footer class="colophon">
+    <a href="https://github.com/{{ site.handle }}">@{{ site.handle }} on GitHub</a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>

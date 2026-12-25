@@ -1,0 +1,30 @@
+title: y3zier blog
+author: Adam
+handle: y3zier
+url: https://y3zier.github.io
+baseurl: ""
+description: "Posts and series by y3zier on application security, open source and other interests."
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+collections:
+  # Render articles before the series lists so both indexes count rendered words.
+  essays:
+    output: true
+    permalink: /:name/
+  series:
+    output: true
+    permalink: /series/:name/
+defaults:
+  - scope:
+      path: ""
+      type: series
+    values:
+      layout: series
+  - scope:
+      path: ""
+      type: essays
+    values:
+      layout: essay
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, node_modules]

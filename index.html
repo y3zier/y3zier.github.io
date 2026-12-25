@@ -1,0 +1,21 @@
+---
+layout: default
+home: true
+---
+<h1>Posts</h1>
+{% assign days = site.essays | group_by: "written" | sort: "name" | reverse %}
+{% for day in days %}
+  {% assign groups = day.items | group_by: "series" | sort: "name" %}
+  {% for group in groups %}
+    {% assign topic = site.series | where: "slug", group.name | first %}
+    {% assign articles = group.items | sort: "part" %}
+    <section class="entry-group">
+      <h2 class="group-heading">
+        <time datetime="{{ day.name | escape }}">{{ day.name | date: "%-d %B %Y" }}</time>{% if topic %}<span>·</span><a href="{{ topic.url | relative_url }}">{{ topic.title | escape }}</a>{% endif %}
+      </h2>
+      <ul class="entries{% unless topic %} plain{% endunless %}" role="list">
+        {% for post in articles %}{% include entry.html post=post archive=true %}{% endfor %}
+      </ul>
+    </section>
+  {% endfor %}
+{% endfor %}

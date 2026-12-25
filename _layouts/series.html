@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<h1>{{ page.title | escape }}</h1>
+<div class="series-intro">
+  <p>{{ page.summary | escape }}</p>
+  {{ content }}
+</div>
+{% assign parts = site.essays | where: "series", page.slug | sort: "part" %}
+<ol class="entries" role="list" start="{{ parts.first.part | default: 1 }}">
+  {% for post in parts %}{% include entry.html post=post %}{% endfor %}
+</ol>
+<nav class="pager" aria-label="Browse writing">
+  <a href="{{ '/series/' | relative_url }}">← All series</a>
+  <a href="{{ '/' | relative_url }}">All posts →</a>
+</nav>

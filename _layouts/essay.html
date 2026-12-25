@@ -1,0 +1,31 @@
+---
+layout: default
+---
+{% if page.series %}
+  {% assign current = site.series | where: "slug", page.series | first %}
+  {% assign items = site.essays | where: "series", page.series | sort: "part" %}
+  {% for item in items %}
+    {% if item.url == page.url %}
+      {% assign i = forloop.index0 | minus: 1 %}
+      {% unless forloop.first %}{% assign before = items[i] %}{% endunless %}
+      {% assign j = forloop.index %}
+      {% unless forloop.last %}{% assign after = items[j] %}{% endunless %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+<article class="reader">
+  <header class="article-title">
+    <h1>{{ page.title | escape }}</h1>
+    <div class="byline">
+      {% if current %}<span>Part {{ page.part }} of <a href="{{ current.url | relative_url }}">{{ current.title | escape }}</a></span>{% endif %}
+      <span><time datetime="{{ page.written }}">{{ page.written | date: "%B %Y" }}</time> · {{ content | strip_html | number_of_words | plus: 199 | divided_by: 200 | at_least: 1 }} min read</span>
+    </div>
+  </header>
+  <div class="prose">
+    {{ content | replace: '<table>', '<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>' | replace: '</table>', '</table></div>' }}
+  </div>
+</article>
+<nav class="pager" aria-label="Continue reading">
+  {% if before %}<a rel="prev" href="{{ before.url | relative_url }}"><span>← Previous</span>{{ before.title | escape }}</a>{% else %}<a href="{{ '/' | relative_url }}">← All posts</a>{% endif %}
+  {% if content contains '<p>Next: <a' and current %}<a href="{{ current.url | relative_url }}"><span>Full series →</span>{{ current.title | escape }}</a>{% elsif after %}<a rel="next" href="{{ after.url | relative_url }}"><span>Next →</span>{{ after.title | escape }}</a>{% elsif current %}<a href="{{ current.url | relative_url }}"><span>Full series →</span>{{ current.title | escape }}</a>{% endif %}
+</nav>

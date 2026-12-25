@@ -1,0 +1,22 @@
+---
+layout: default
+title: Series
+permalink: /series/
+summary: "Browse the series on y3zier blog in reading order."
+---
+<h1>Series</h1>
+<ul class="entries catalogue" role="list">
+  {% assign topics = site.series | sort: "title" %}
+  {% for topic in topics %}
+    {% assign parts = site.essays | where: "series", topic.slug %}
+    {% if parts.size > 0 %}
+    <li><a href="{{ topic.url | relative_url }}">
+      <div>
+        <h2>{{ topic.title | escape }}</h2>
+        <p>{{ topic.summary | escape }}</p>
+      </div>
+      <span class="count">{{ parts.size }} {% if parts.size == 1 %}post{% else %}posts{% endif %}</span>
+    </a></li>
+    {% endif %}
+  {% endfor %}
+</ul>
