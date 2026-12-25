@@ -46,7 +46,7 @@ It also went the other way. It gave my tool credit for only eight reports out of
 
 ## Why not just send everything?
 
-Because there is a person on the other side who has to read it. curl ended its bug bounty after a flood of AI-written reports [1]. A lot of open source is somebody's evening project, same as mine, and a report that sounds right and isn't can eat that whole evening.
+Because there is a person on the other side who has to read it. curl ended its bug bounty after a flood of AI-written reports[^1]. A lot of open source is somebody's evening project, same as mine, and a report that sounds right and isn't can eat that whole evening.
 
 I do this because I like it, and because helping open source projects secure themselves for free is a pretty good use of a scanner. Flooding them with maybes would be the opposite of that.
 
@@ -58,6 +58,4 @@ After this one I will write about the bugs themselves, one post per bug, when th
 
 Back to the list: [Real findings]({{ '/real-findings/' | relative_url }})
 
----
-
-[1] Daniel Stenberg, the end of the curl bug bounty (January 2026): <https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/>
+[^1]: Daniel Stenberg, the end of the curl bug bounty (January 2026): <https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/>

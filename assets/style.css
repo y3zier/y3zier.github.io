@@ -101,11 +101,13 @@ code { padding: .08em .25em; border-radius: .2em; }
 pre { padding: 1em; overflow: auto; }
 pre code { font-size: 1em; padding: 0; }
 sup { font-size: .7em; line-height: 0; }
-.footnote { text-decoration: none; margin-left: .1em; }
+.footnote { text-decoration: none; font-weight: 600; padding: .35em .16em; }
+.reversefootnote { display: inline-block; padding: 0 .28rem; text-decoration: none; font-size: 1.1rem; }
 .footnote:hover { text-decoration: underline; }
 .footnotes { border-top: 1px solid var(--line); margin-top: 2.25rem; padding-top: 1rem; font-size: .91rem; line-height: 1.55; }
 .footnotes p { margin: .55em 0; }
-.footnotes li:target, sup:target { background: var(--subtle); }
+.footnotes li:target { background: var(--subtle); outline: 2px solid var(--link); outline-offset: .15rem; }
+sup:target .footnote { color: var(--bg); background: var(--link); border-radius: .2em; }
 .pager { border-top: 1px solid var(--line); margin-top: 2.65rem; padding-top: 1.3rem; align-items: flex-start; font-size: 1rem; line-height: 1.4; }
 .pager a { max-width: 48%; font-weight: 550; text-wrap: pretty; }
 .pager span { display: block; font-size: .875rem; color: var(--quiet); font-weight: 400; margin-bottom: .3rem; }

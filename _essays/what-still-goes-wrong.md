@@ -68,12 +68,10 @@ All together I checked about half of the 15, and none of those was made up. That
 
 ## One run is just one run
 
-Models don't give the same answer twice. In one public benchmark the same setup scored 16%, 20% and 36% in three runs [1]. Most of my comparisons are one run per side, so take them as a hint, I do the same.
+Models don't give the same answer twice. In one public benchmark the same setup scored 16%, 20% and 36% in three runs[^1]. Most of my comparisons are one run per side, so take them as a hint, I do the same.
 
 I could have skipped this post, but a lot of what I improved in the last weeks came from this list, and it would be a bit unfair to show you only the wins.
 
 Next: [Why every finding needs a human]({{ '/why-every-finding-needs-a-human/' | relative_url }})
 
----
-
-[1] Harness, LLMScanBench Q3 2026: <https://www.harness.io/blog/llmscanbench-q3-2026-choosing-the-right-approach-for-ai-vulnerability-discovery>
+[^1]: Harness, LLMScanBench Q3 2026: <https://www.harness.io/blog/llmscanbench-q3-2026-choosing-the-right-approach-for-ai-vulnerability-discovery>

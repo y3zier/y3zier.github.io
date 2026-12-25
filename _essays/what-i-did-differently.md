@@ -26,7 +26,7 @@ So my tool does that part up front. For every entry point it works out what the 
 
 ## I teach it frameworks, never apps
 
-I knew that Semgrep was doing something in this direction. There is also a research paper from October 2026 called ABSENTIA [1], which I hadn't read when I built mine. They also build a map first, but they do it differently.
+I knew that Semgrep was doing something in this direction. There is also a research paper from October 2026 called ABSENTIA[^1], which I hadn't read when I built mine. They also build a map first, but they do it differently.
 
 In ABSENTIA a model reads each app and writes the patterns for its map. The authors say that every app decides on its own who can do what, so "no rule written in advance carries to the next."
 
@@ -80,6 +80,4 @@ Everybody has the same models now, so I think it makes more sense to work on eve
 
 Next: [Real findings]({{ '/real-findings/' | relative_url }})
 
----
-
-[1] ABSENTIA, arXiv:2610.00977: <https://arxiv.org/abs/2610.00977>
+[^1]: ABSENTIA, arXiv:2610.00977: <https://arxiv.org/abs/2610.00977>
