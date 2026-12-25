@@ -1,7 +1,7 @@
 title: y3zier blog
 author: Adam
 handle: y3zier
-url: https://y3zier.github.io
+url: https://y3zier.com
 baseurl: ""
 description: "Posts and series by y3zier on application security, open source and other interests."
 markdown: kramdown
