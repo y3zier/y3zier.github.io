@@ -1,4 +1,4 @@
-# y3zier blog
+# y3zier's blog
 
 A personal blog for standalone posts and series. Jekyll builds Markdown into static pages. The stylesheet uses system fonts, follows the reader’s colour scheme and has a print layout. No client-side scripts, external fonts or analytics.
 
