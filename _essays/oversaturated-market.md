@@ -48,7 +48,7 @@ I reported twelve bugs to eight open source projects, all in one week of Decembe
 
 I was stoked for days, to be honest. This is code that other researchers, and probably a lot of other people's LLMs, are looking at all the time.
 
-Nothing is published yet, so no names here. I keep the score in [Real findings]({{ '/real-findings/' | relative_url }}), including the ones that get downgraded.
+The first three advisories came out on 26 December, all for Lychee, a photo gallery that you host yourself. The other projects stay without names until theirs are public. I keep the score in [Real findings]({{ '/real-findings/' | relative_url }}), including the ones that get downgraded.
 
 A lot also doesn't work. On apps it had never seen, the tool did much worse than on the ones I tuned it on, and on one of them picking leads at random would have been better. That is in [What still goes wrong]({{ '/what-still-goes-wrong/' | relative_url }}).
 

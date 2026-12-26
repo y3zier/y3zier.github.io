@@ -6,7 +6,7 @@ written: "2026-12-24"
 summary: "Twelve reports to eight projects, including the ones that got downgraded."
 ---
 
-*I update this page when something changes. Last update: 24 December 2026.*
+*I update this page when something changes. Last update: 26 December 2026.*
 
 Everybody who builds a tool like mine says that it finds real bugs, so I'd rather just show the list. Here is everything I reported, what the maintainers said, and what happened later, also when a report gets downgraded or rejected.
 
@@ -19,10 +19,10 @@ There are no project names until the advisory is public. When it is, the row get
 | | |
 |---|---|
 | Reports sent | 12, to 8 open-source projects |
-| Look accepted | 5 |
-| Fixed in a release | 1 |
-| Waiting for an answer | 7 |
-| Advisories published | 0 |
+| Look accepted | 6 |
+| Fixed in a release | 3 |
+| Waiting for an answer | 6 |
+| Advisories published | 3 |
 
 ## The reports
 
@@ -36,14 +36,26 @@ There are no project names until the advisory is public. When it is, the row get
 | 6 | D | 18 Dec | High | not dated | tool | No answer yet |
 | 7 | E | 22 Dec | High → High | not dated | tool | Looks accepted |
 | 8 | F | 22 Dec | High | not dated | tool | Waiting |
-| 9 | G | 22 Dec | High | not dated | me | Waiting |
-| 10 | G | 22 Dec | High → Medium | not dated | me | Accepted, lowered |
-| 11 | G | 22 Dec | High → Medium | not dated | me | Accepted, lowered |
+| 9 | Lychee | 22 Dec | High → Medium | not dated | me | [Published](https://github.com/LycheeOrg/Lychee/security/advisories/GHSA-mr6w-52xv-mjr9), fixed in 8.0.0 |
+| 10 | Lychee | 22 Dec | High → Medium | not dated | me | [Published](https://github.com/LycheeOrg/Lychee/security/advisories/GHSA-jq4c-594q-qq36), fixed in 8.0.0 |
+| 11 | Lychee | 22 Dec | High → Medium | not dated | me | [Published](https://github.com/LycheeOrg/Lychee/security/advisories/GHSA-x8cg-r9cp-94fr), the new interface in 8.0.0 doesn't have it |
 | 12 | H | 22 Dec | High | not dated | tool | Being worked on |
 
 "Written up by: me" means that the tool pointed at the place and I did the rest.
 
 I only report highs on open source. I test everything by hand, my time is always the biggest bottleneck, and I'd rather spend it on something that matters for the people running that software. That's why you won't find mediums here, unless a maintainer decided that my high is a medium.
+
+## The public ones
+
+### Lychee
+
+Lychee is a photo gallery that you host yourself. I sent three reports on 22 December, version 8.0.0 came out two days later, and on 26 December all three advisories were public. I filed them as high and they were published as medium.
+
+- **Album password (number 9).** You can put a password on a public album. The album's setting for full size photos still counted for people who never typed that password, so if the same photo was also in an album they could open, they could get the original. I also reported the downloads, but that part is how it's meant to work.
+- **Album cover (number 10).** Somebody who was allowed to edit your private photo could set it as the cover of their own public album, even if the photo wasn't in that album, and then every guest could see it.
+- **Map (number 11).** A GPX track could be a valid track and valid JavaScript at the same time. Together with a photo title that the old map showed as HTML, it was enough to run a script in the browser of whoever clicked that photo on the map.
+
+All three were sitting next to something that had already been reported and published before. Numbers 9 and 11 get around an earlier fix, and number 10 is in the same code as an older advisory. The whole story is in [Three Lychee bugs right next to older fixes]({{ '/three-lychee-bugs/' | relative_url }}).
 
 ## What I see in it so far
 
@@ -51,12 +63,13 @@ Old bugs can survive a lot. I dated four of the twelve from git history. One of 
 
 I am also not alone there. Number 2 was reported by two other people as well.
 
-I filed all twelve as high, and two of the five that look accepted came back as medium. It happens the other way too, because the tool itself had rated at least three of my highs as medium.
+I filed all twelve as high, and three of the six that look accepted came back as medium. It happens the other way too, because the tool itself had rated at least three of my highs as medium.
 
-And it's still very early. The oldest report is a bit over a week old and most of the table is waiting. Some of it may end badly, and I'll update it then as well.
+And it's still very early. The oldest report is ten days old and half of the table is waiting. Some of it may end badly, and I'll update it then as well.
 
 Next: [What still goes wrong]({{ '/what-still-goes-wrong/' | relative_url }})
 
 ## Changes
 
+- 26 December 2026: the first three advisories are public, all for Lychee. Number 9 was accepted and lowered to medium.
 - 24 December 2026: first version.

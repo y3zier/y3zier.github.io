@@ -126,7 +126,7 @@ tbody tr:hover { background: var(--subtle); }
 }
 table:has(th:nth-child(7)) { min-width: 52rem; }
 table:has(th:nth-child(7)) td:nth-child(-n+5) { white-space: nowrap; }
-table:has(th:nth-child(3)):not(:has(th:nth-child(5))) :is(th,td):not(:first-child) { text-align: right; }
+table:has(th:nth-child(3)):not(:has(th:nth-child(5), td a)) :is(th,td):not(:first-child) { text-align: right; }
 @media screen and (max-width: 58rem) {
   table:has(th:nth-child(7)) :is(th,td):first-child { position: sticky; left: 0; background-color: var(--subtle); box-shadow: 1px 0 var(--line); }
   .table-wrap:has(th:nth-child(7))::before { content: "Scroll across to see all columns →"; display: block; color: var(--quiet); font-size: .84rem; margin-bottom: .6rem; }

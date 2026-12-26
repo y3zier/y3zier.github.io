@@ -54,7 +54,7 @@ I do this because I like it, and because helping open source projects secure the
 
 I want to be a smaller bottleneck. The next thing I'd like to build is a sandbox where the tool tries to prove its own findings before it shows them to me. That could take a lot of the lab work off me. Deciding how bad something is and what is worth somebody's time will stay with me, I think.
 
-After this one I will write about the bugs themselves, one post per bug, when the advisories are public.
+After this one I will write about the bugs themselves, when the advisories are public. The first post is already there: [Three Lychee bugs right next to older fixes]({{ '/three-lychee-bugs/' | relative_url }}).
 
 Back to the list: [Real findings]({{ '/real-findings/' | relative_url }})
 
