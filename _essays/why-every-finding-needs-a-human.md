@@ -6,7 +6,7 @@ written: "2026-12-24"
 summary: "My AI found five mistakes in its own write-up. All in my favour."
 ---
 
-My tool raises findings faster than I can check them. It has flagged a lot more highs than the twelve reports I sent, and the difference between those two numbers is basically my evenings.
+My tool raises findings faster than I can check them. In open source projects alone it has marked more than a hundred places as high or critical, and I have fifteen reports on the list. Some of those places are just wrong, but I only know which ones after I check them, so the difference between those two numbers is basically my evenings.
 
 ## It looks right and then it doesn't work
 
@@ -24,7 +24,7 @@ Building labs takes time, so I only do it when something looks like a high or a 
 
 ## The tool points and I dig
 
-All twelve reports started from a place the tool pointed me to. Eight of them it wrote up on its own. With the other four it sent me to the right place, but the bug I ended up reporting was not in its findings and I worked it out by hand.
+The twelve reports I originally listed all started from a place the tool pointed me to. Eight of them it wrote up on its own. With the other four it sent me to the right place, but the bug I ended up reporting was not in its findings and I worked it out by hand.
 
 The tool is great at going through hundreds of leads and saying "look here". Deciding which of them is worth an evening is still on me.
 
@@ -32,7 +32,7 @@ The tool is great at going through hundreds of leads and saying "look here". Dec
 
 You can't read severity from the code alone. It depends on who gets hurt, what they can lose, and what the attacker already has.
 
-The tool had rated at least three of my highs as medium. And maintainers have already lowered two of my highs to medium, so I am not always right about it either. They know better than me how people use their software.
+The tool had rated at least three of my highs as medium. And maintainers have already lowered three of my highs to medium, so I am not always right about it either. They know better than me how people use their software.
 
 ## AI also oversold me my own results
 

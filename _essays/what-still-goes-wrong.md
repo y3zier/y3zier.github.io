@@ -36,7 +36,7 @@ I write the map code for each framework by hand. When an app does something I ha
 
 I found one of these holes by accident, when I was comparing my tool with a plain AI agent. At first I was winning by a lot. Then I gave the agent five times more budget and it caught up, and many of its extra bugs were in a part of the app my tool can't read at all. The agent just wandered in there, and mine never got a lead that would send it.
 
-## A good idea that didn't work
+## A good idea that didn't work the first time
 
 Several of my reports are right next to an older security fix. Somebody fixed the bug in one place and the same mistake was still there a bit further.
 
@@ -44,7 +44,9 @@ So I thought I had a method: take every published fix and search around it. I bu
 
 Then I tried it on 32 cases it hadn't seen. I decided up front that at least 16 of them have to land in the first ten leads. It got 9. The normal ranking got 4, so maybe there is something there, but it's really not what those first five promised me.
 
-I still do it by hand and it still works for me. I just didn't manage to teach it to the tool.
+So I tried it in a different way. Now the model gets one published fix, works out the rule behind it and looks for other places that need the same rule and don't have it. On one app I gave it 119 fixes. It came back with 100 findings and 84 of them survived the tool's own check. After reading those 84 against the code, 37 had some real effect. The rest were too small to matter, meant to work like that, switched off by default or just wrong, and two are still open questions.
+
+On another app I gave it 50 fixes and there was nothing in it that I would report. So it works a lot better than the first version, but it depends on the app, and more than half of what it says still falls away when somebody reads the code.
 
 ## Severity goes wrong both ways
 

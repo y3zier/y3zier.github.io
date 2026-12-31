@@ -76,6 +76,6 @@ If you run Lychee, update to 8.0.0 and stay on the new interface, it's the defau
 
 So if I had to take one thing from it: when you see a fix, check where else the same rule should be. Somebody fixed the ZIP download and the full size photos were forgotten, and it was the same story with the two maps. It's not rocket science, but you need to know that this second place exists.
 
-I tried to teach that to my tool, and so far it works a lot worse than I hoped. More about it in [What still goes wrong]({{ '/what-still-goes-wrong/' | relative_url }}). The tool is good at reading code, but for now it needs me next to it, and as a pair we are doing better than I expected.
+I tried to teach that to my tool. The first version worked a lot worse than I hoped, and the second one is better but still needs a lot of checking. More about it in [What still goes wrong]({{ '/what-still-goes-wrong/' | relative_url }}). The tool is good at reading code, but for now it needs me next to it, and as a pair we are doing better than I expected.
 
 Back to the list: [Real findings]({{ '/real-findings/' | relative_url }})
