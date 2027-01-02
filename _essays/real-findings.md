@@ -6,13 +6,13 @@ written: "2026-12-24"
 summary: "Twenty bugs in fifteen reports to eleven open source projects."
 ---
 
-*I update this page when something changes. Last update: 31 December 2026.*
+*I update this page when something changes. Last update: 2 January 2027.*
 
 Everybody who builds a tool like mine says that it finds real bugs, so I'd rather just show the list. Here are the open source reports I'm keeping track of, what the maintainers said, and what happened later, also when a report gets downgraded or rejected.
 
 I ran my tool on every one of these projects first. Some of the bugs it wrote up on its own, and some I worked out by hand from there. I reproduced every one of them live before sending it.
 
-There are no project names until the advisory is public. When it is, the row gets a name and a link, and I will write a separate post about the bug.
+There are no project names until the advisory is public. When it is, the row gets a name and a link, and I write a post with the technical details.
 
 ## The score so far
 
@@ -20,15 +20,15 @@ There are no project names until the advisory is public. When it is, the row get
 |---|---|
 | Reports on this list | 15, to 11 open-source projects |
 | Bugs in them | 20 |
-| Accepted or fixed | 13, including 2 that look accepted |
-| Fixed in a release | 9 |
-| Of those 13, still without a public advisory | 10 |
+| Accepted or fixed | 13, including 1 that looks accepted |
+| Fixed in a release | 10 |
+| Of those 13, still private | 3 |
 | Waiting for an answer | 7 |
-| Advisories published | 3 |
+| Public bugs | 10 |
 
 Number 15 is one report with six bugs in it, and all six are fixed. That's how I got twenty bugs out of fifteen reports.
 
-Numbers 7 and 14 are the two that look accepted. Number 12 is being worked on, but I'm still counting it as waiting.
+Number 14 is the one that looks accepted. Number 12 is being worked on, but I'm still counting it as waiting.
 
 ## The reports
 
@@ -40,21 +40,23 @@ Numbers 7 and 14 are the two that look accepted. Number 12 is being worked on, b
 | 4 | C | mid-Dec | High | over 10 years | tool | No answer yet |
 | 5 | C | mid-Dec | High | not dated | me | No answer yet |
 | 6 | D | 18 Dec | High | not dated | tool | No answer yet |
-| 7 | E | 22 Dec | High → High | not dated | tool | Looks accepted |
+| 7 | Pelican Panel | 22 Dec | High → High | not dated | tool | [Published](https://github.com/pelican/panel/security/advisories/GHSA-2jvv-97mr-x7fh), fixed in 1.0.1 |
 | 8 | F | 22 Dec | High | not dated | tool | Waiting |
 | 9 | Lychee | 22 Dec | High → Medium | not dated | me | [Published](https://github.com/LycheeOrg/Lychee/security/advisories/GHSA-mr6w-52xv-mjr9), fixed in 8.0.0 |
 | 10 | Lychee | 22 Dec | High → Medium | not dated | me | [Published](https://github.com/LycheeOrg/Lychee/security/advisories/GHSA-jq4c-594q-qq36), fixed in 8.0.0 |
 | 11 | Lychee | 22 Dec | High → Medium | not dated | me | [Published](https://github.com/LycheeOrg/Lychee/security/advisories/GHSA-x8cg-r9cp-94fr), the new interface in 8.0.0 doesn't have it |
 | 12 | H | 22 Dec | High | not dated | tool | Being worked on |
 | 13 | I | 18 Dec | High | not dated | me | Waiting |
-| 14 | J | 22 Dec | not set yet | not dated | me | Looks accepted |
-| 15 | K | mid-Dec | 4 High, 2 Medium | not dated | tool and me | All six fixed in a release, no advisory yet |
+| 14 | J | 22 Dec | High | not dated | me | Looks accepted |
+| 15 | Krayin | mid-Dec | 4 High, 2 Medium → see the CVEs | not dated | tool and me | [All six public]({{ '/published-findings/' | relative_url }}), all six fixed in 2.2.9 |
 
 "Written up by: me" means that the tool pointed at the place and I did the rest.
 
 I usually only report highs on open source. I test everything by hand, my time is always the biggest bottleneck, and I'd rather spend it on something that matters for the people running that software. That's why you won't find many mediums here. Two of them went along with four highs in number 15, and the other three are there because a maintainer decided that my high is a medium.
 
 ## The public ones
+
+Six of the ten are in Krayin, three in Lychee and one in Pelican Panel. I'm credited on four of the Krayin CVEs. The technical notes on Krayin and Pelican Panel are in [Published findings]({{ '/published-findings/' | relative_url }}), and Lychee has its own post.
 
 ### Lychee
 
@@ -74,7 +76,7 @@ I am also not alone there. Number 2 was reported by two other people as well.
 
 I filed reports 1 to 12 as high. Of those twelve, six look accepted or are fixed, and three of those six came back as medium. It happens the other way too, because the tool itself had rated at least three of my highs as medium.
 
-And it's still very early. The oldest report is a bit over two weeks old and 7 of the 20 bugs are waiting for an answer. Some of it may end badly, and I'll update it then as well.
+And it's still very early. The oldest report is almost three weeks old and 7 of the 20 bugs are waiting for an answer. Some of it may end badly, and I'll update it then as well.
 
 I also sent three reports to a paid bug bounty program, and those are not in the table. Two were closed as duplicates, and one passed the first check and is waiting for the real one. I can't say more about them for now.
 
@@ -82,6 +84,7 @@ Next: [What still goes wrong]({{ '/what-still-goes-wrong/' | relative_url }})
 
 ## Changes
 
+- 2 January 2027: Krayin (15) and Pelican Panel (7) are public, so they have names now. The technical notes on both are in [Published findings]({{ '/published-findings/' | relative_url }}).
 - 31 December 2026: added numbers 13 to 15. They were sent earlier in December and were missing from this list. All six bugs from number 15 are fixed in a release.
 - 26 December 2026: the first three advisories are public, all for Lychee. Number 9 was accepted and lowered to medium.
 - 24 December 2026: first version.

@@ -44,11 +44,11 @@ I am not the only one who maps the app first. Semgrep's commercial product and t
 
 ## Effects so far
 
-I reported twenty bugs to eleven open source projects, all within about ten days in December. I ran my tool on every one of those projects first. Some of the bugs it wrote up on its own, some I worked out by hand from there, and I reproduced every single one live before sending it. Thirteen of the twenty look accepted or are already fixed. Nine of those fixes are out in a release, and one bug got fixed the same day I reported it. Another one was sitting in the code for over ten years.
+I reported twenty bugs to eleven open source projects, all within about ten days in December. I ran my tool on every one of those projects first. Some of the bugs it wrote up on its own, some I worked out by hand from there, and I reproduced every single one live before sending it. Thirteen of the twenty look accepted or are already fixed. Ten of those fixes are out in a release, and one bug got fixed the same day I reported it. Another one was sitting in the code for over ten years.
 
 I was stoked for days, to be honest. This is code that other researchers, and probably a lot of other people's LLMs, are looking at all the time.
 
-The first three advisories came out on 26 December, all for Lychee, a photo gallery that you host yourself. The other ten don't have public advisories yet, so I'm leaving those projects unnamed. I keep the score in [Real findings]({{ '/real-findings/' | relative_url }}), including the ones that get downgraded.
+The first three advisories came out on 26 December, all for Lychee, a photo gallery that you host yourself. Krayin and Pelican Panel followed around New Year, and the technical notes are in [Published findings]({{ '/published-findings/' | relative_url }}). Of those thirteen bugs, ten are now public. I'm keeping the other three projects unnamed for now. I keep the score in [Real findings]({{ '/real-findings/' | relative_url }}), including the ones that get downgraded.
 
 A lot also doesn't work. On apps it had never seen, the tool did much worse than on the ones I tuned it on, and on one of them picking leads at random would have been better. That is in [What still goes wrong]({{ '/what-still-goes-wrong/' | relative_url }}).
 
